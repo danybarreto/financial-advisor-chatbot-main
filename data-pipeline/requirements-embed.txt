@@ -1,0 +1,8 @@
+# Apple Silicon (M4) friendly
+torch==2.7.1
+transformers==4.45.2
+sentence-transformers==3.1.1
+opensearch-py==2.7.1
+tqdm==4.66.4
+numpy>=1.26.0
+safetensors>=0.4.5
